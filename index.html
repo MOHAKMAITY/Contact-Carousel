@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Call App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>My Call List</h1>
+
+    <div class="stack" id="stack"></div>
+
+    <div class="buttons">
+        <button id="upBtn">↑ Previous</button>
+        <button id="downBtn">Next ↓</button>
+    </div>
+
+    <button id="addBtn">+ Add Contact</button>
+
+    <div class="form-container" id="formContainer">
+
+        <form id="form">
+
+            <h2>New Contact</h2>
+
+            <input type="url" id="imageUrl" placeholder="Image URL" required>
+
+            <input type="text" id="fullName" placeholder="Full Name" required>
+
+            <input type="text" id="homeTown" placeholder="Home Town" required>
+
+            <input type="text" id="purpose" placeholder="Purpose of Call" required>
+
+            <div class="categories">
+
+                <label>
+                    <input type="radio" name="category" value="Personal">
+                    Personal
+                </label>
+
+                <label>
+                    <input type="radio" name="category" value="Professional">
+                    Professional
+                </label>
+
+                <label>
+                    <input type="radio" name="category" value="Other">
+                    Other
+                </label>
+
+            </div>
+
+            <button type="submit">Save Contact</button>
+
+            <button type="button" class="close" id="closeBtn">
+                Close
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
